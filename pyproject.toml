@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "codeXglitch"
+version = "1.0.0"
+description = "Lightweight, offline static code analysis tool for Python"
+readme = "README.md"
+authors = [{ name = "CHANDU SR", email = "chhhanduuu@gmail.com" }]
+license = { text = "MIT" }
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Topic :: Software Development :: Quality Assurance",
+    "Topic :: Security",
+]
+keywords = ["static-analysis", "security", "linter", "ast", "python", "code-quality"]
+requires-python = ">=3.8"
+dependencies = []
+
+[project.scripts]
+codexglitch = "codexglitch.cli:main"
+
+[project.urls]
+"Homepage" = "https://github.com/chandusrchandusr5-droid/codeXglitch"
+"Bug Tracker" = "https://github.com/chandusrchandusr5-droid/codeXglitch/issues"
