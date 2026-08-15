@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "codeXglitch"
-version = "1.0.0"
+version = "1.0.1"
 description = "Lightweight, offline static code analysis tool for Python"
 readme = "README.md"
 authors = [{ name = "CHANDU SR", email = "chhhanduuu@gmail.com" }]
